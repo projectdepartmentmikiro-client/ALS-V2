@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Return Ticket</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="ticket">
+<h2>Return Ticket</h2>
+<p><strong>Student ID:</strong> {{student_id}}</p>
+<p><strong>Timestamp:</strong> {{ts}}</p>
+<img src="{{ qr_filename }}" alt="QR Code">
+<p>Scan QR code for verification</p>
+</div>
+</body>
+</html>

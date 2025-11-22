@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Return</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="card">
+<h2>Return a Book</h2>
+<form id="returnForm" method="post">
+<input type="text" name="student_id" placeholder="Student ID" required>
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="text" name="course" placeholder="Course" required>
+<input type="text" name="book_title" placeholder="Book Title" required>
+<input type="email" name="email" placeholder="Email" required>
+
+<video id="video" autoplay></video>
+<button type="button" id="captureBtn">Capture Photo</button>
+<canvas id="canvas" style="display:none;"></canvas>
+<img id="preview">
+
+<input type="hidden" name="photo_base64" id="photo_base64">
+<button type="submit">Submit Return</button>
+</form>
+</div>
+
+<div class="modal" id="loadingModal">
+<div class="spinner"></div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
